@@ -7,6 +7,10 @@
 - Functional programming makes it easier to solve combinatorics problems
 - Working with streams and infinite lists
 - Optimizing computations
+- Real life implications of the theorem
+
+## Web applications
+- Small web app to generate table rounds
 
 ## Readings
 - EPLF MOOC on Scala Functional Programming
