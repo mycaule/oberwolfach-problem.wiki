@@ -1,3 +1,6 @@
-Command line options parsing : [scopt](https://github.com/scopt/scopt)
+## Libraries
+- Command line options parsing : [scopt](https://github.com/scopt/scopt)
 
-Functional programming makes it easier to solve combinatorics problems.
+## Blog post ideas
+- Transitioning from mathematical reasoning to function definition
+- Functional programming makes it easier to solve combinatorics problems
