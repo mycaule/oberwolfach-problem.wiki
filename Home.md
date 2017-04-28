@@ -4,3 +4,4 @@
 ## Blog post ideas
 - Transitioning from mathematical reasoning to function definition
 - Functional programming makes it easier to solve combinatorics problems
+- Working with streams and infinite lists
