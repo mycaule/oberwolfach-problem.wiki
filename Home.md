@@ -11,4 +11,4 @@
 ## Readings
 - EPLF MOOC on Scala Functional Programming
 - Functional programming in Scala / Manning
-- Journal of Combinatioral Theory http://www.sciencedirect.com/science/article/pii/S0097316502000110
+- Journal of Combinatorial Theory http://www.sciencedirect.com/science/article/pii/S0097316502000110
